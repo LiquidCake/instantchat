@@ -1,7 +1,8 @@
 FROM alpine:latest
 
 RUN apk --no-cache add ca-certificates \
-    && apk --no-cache upgrade ca-certificates
+    && apk --no-cache upgrade ca-certificates \
+    && update-ca-certificates
 
 # Set the Current Working Directory inside the container
 RUN mkdir /app
